@@ -17,8 +17,12 @@ dotnet pack -c Release -o artifacts
 
 This will generate .nupkg files inside the artifacts folder.
 
-- Buseon.Infrastructure.0.1.0.nupkg
-- Buseon.Infrastructure.CQRS.0.1.0.nupkg
+- Buseon.Infrastructure.0.2.0.nupkg
+- Buseon.Infrastructure.Mediator.0.3.0.nupkg
+- Buseon.Infrastructure.CQRS.0.1.2.nupkg
+- Buseon.Infrastructure.Validation.0.1.1.nupkg
+- Buseon.Infrastructure.Logging.0.1.0.nupkg
+- Buseon.Infrastructure.WebContext.0.1.0.nupkg
 
 This .nupkg is the NuGet package.
 
@@ -32,6 +36,10 @@ mkdir ~/nuget-local
 Copy the package
 ```bash
 cp bin/Release/*.nupkg ~/nuget-local
+```
+or
+```
+cp artifacts/*.nupkg ~/nuget-local
 ```
 
 Add the source
